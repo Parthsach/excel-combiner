@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Streamlit config/cache
+.streamlit/
+
+# VS Code directory (optional, but keep local workspace settings untracked if needed)
+.vscode/
